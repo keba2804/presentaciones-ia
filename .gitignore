@@ -1,0 +1,7 @@
+capturas_revision/
+dist/
+__pycache__/
+*.pyc
+*.antes-*
+.DS_Store
+Thumbs.db

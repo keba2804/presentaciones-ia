@@ -1,0 +1,36 @@
+/* Tokens y base comunes a todas las escenas. Fuentes del sistema (Windows 11): sin descargas, funciona sin internet.
+   Para otra marca, cambie SOLO los colores de :root (ver docs/04_reglas_de_contenido.md, "Identidad visual"). */
+:root {
+  --fondo: #05070d;
+  --fondo-2: #0b1020;
+  --marino: #12204a;
+  --azul: #2f5bd3;        /* azul de la marca */
+  --cian: #4fd8ff;        /* la IA sugiere */
+  --oro: #f2c14e;         /* la persona decide */
+  --rojo: #ff4d5e;        /* nadie controla / alerta */
+  --ok: #3ddc97;
+  --tinta: #eef2fb;
+  --tinta-2: #a9b3c9;
+  --tenue: #5d6880;
+  --ff-titulo: "Bahnschrift", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --ff-texto: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --ff-mono: "Cascadia Mono", "Consolas", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--fondo); overflow: hidden; color: var(--tinta); font-family: var(--ff-texto); }
+#escenario { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; overflow: hidden; background: var(--fondo); }
+.escena { position: absolute; inset: 0; display: none; overflow: hidden; }
+.escena.activa { display: block; }
+.escena.creando:not(.activa) { display: block; visibility: hidden; pointer-events: none; }
+#hud { position: fixed; left: 12px; bottom: 10px; max-width: 46vw; padding: 8px 12px; border-radius: 10px; background: rgba(5,7,13,.85);
+  border: 1px solid #1d2742; color: var(--tinta-2); font: 13px/1.4 var(--ff-texto); display: none; z-index: 10; }
+#hud.visible { display: block; }
+#hud .hud-nota { margin-top: 4px; color: var(--tinta); }
+/* utilidades */
+.titulo { font-family: var(--ff-titulo); font-weight: 600; letter-spacing: -.01em; }
+.kicker { font-family: var(--ff-texto); font-size: 22px; letter-spacing: .32em; text-transform: uppercase; color: var(--cian); }
+.mono { font-family: var(--ff-mono); }
+.centro { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
+.oro { color: var(--oro); }
+.cian { color: var(--cian); }
+.fuente { font: 500 18px var(--ff-texto); color: var(--tenue); letter-spacing: .02em; }
