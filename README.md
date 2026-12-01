@@ -38,3 +38,7 @@ Nació de una presentación real, hecha en dos días con siete agentes en parale
 
 - Edge o Chrome (la presentación) y Python 3.11+ con Playwright (las herramientas de revisión).
 - Claude Code y, opcionalmente, Codex CLI (o el plugin de Codex dentro de Claude Code).
+
+## Licencia
+
+[MIT](LICENSE): úselo, cópielo, modifíquelo y compártalo libremente, también con fines comerciales. Solo mantenga el aviso de autoría y la licencia en las copias del código.
