@@ -2,7 +2,7 @@
 
 Plantilla y estándar para hacer **presentaciones animadas con varios agentes de IA trabajando a la vez** (Claude Code y Codex).
 
-Nació de una presentación real para un comité de gerentes, hecha en dos días con siete agentes en paralelo. Esto no es esa presentación: es el **método** y las **piezas reutilizables** para hacer otras parecidas, con calidad pareja y sin depender de una persona.
+Nació de una presentación real, hecha en dos días con siete agentes en paralelo. Esto no es esa presentación: es el **método** y las **piezas reutilizables** para hacer otras parecidas, con calidad pareja y sin depender de una persona.
 
 ## Qué trae
 
